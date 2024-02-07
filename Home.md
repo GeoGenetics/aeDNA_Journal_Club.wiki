@@ -4,7 +4,7 @@ This journal club is an open offer to anyone who would like to read and discuss 
 
 Since this is a new Journal Club it will be possible to help shape the format and how we do it. At the moment, Rikai, Guilia and myself, have volunteered to establish this new tradition. The CAEG centre will support the event with cake!!  
 
-The first paper we will discuss is the (Massilani paper)[https://www.pnas.org/doi/epdf/10.1073/pnas.2113666118] and Rikai will give a short introduction to it. But it is important that you also read the paper so we can have a fruitful discussion! Please accept the coming calendar invitation if you are joining! 
+The first paper we will discuss is the [Massilani paper](https://www.pnas.org/doi/epdf/10.1073/pnas.2113666118) and Rikai will give a short introduction to it. But it is important that you also read the paper so we can have a fruitful discussion! Please accept the coming calendar invitation if you are joining! 
 
 A Programme could be as follows: 
 
