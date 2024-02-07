@@ -29,7 +29,7 @@ Yasuhide Nakamura et al., (2023) DNA metabarcoding focusing on the plankton comm
 Simon Belle et al., (2024). Drivers and resilience of methane-derived carbon contribution to chironomid biomass in boreal lakes. Aquatic Sciences.
 Kaida Peng et al., (2024) Characterization of driving factors for the long-term succession of bloom-forming cyanobacterial genera in Lake Erhai, southwest China. Journal of Environmental Management.
 Haoyu Li et al., (2024) Sedimentary DNA reveals the link between microbial community dynamics and climate during the late last glaciation in the offshore region of the Zambezi River, Southwest Indian Ocean. Science of The Total Environment.
-
+```
 Preprints
 ```
 Darjan Gande (2023) "Recovering short DNA fragments from minerals and marine sediments: a comparative study evaluating lysis and isolation approaches" available at BioRxiv. 
@@ -43,4 +43,3 @@ Lastly, if you have any question send us an email:
 Rikai: rikai.sawafuji@sund.ku.dk
 Guilia: giulia.zampirolo@sund.ku.dk
 Mikkel: mwpedersen@sund.ku.dk
-
