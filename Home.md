@@ -1,4 +1,4 @@
-Welcome to the Ancient eDNA Journal Club wiki!
+# Welcome to the Ancient eDNA Journal Club wiki!
 
 **Next Journal Club meeting is the 14th of March, at 2pm in the Forhus 7 at the GeoGenetic meeting room.**
 
