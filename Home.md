@@ -17,7 +17,7 @@ Mikkel: mwpedersen@sund.ku.dk
 
 
 
-[Geoff Smith](https://doi.org/10.1038/s41559-023-02303-6) et al., (2024) published "The ecology, subsistence and diet of ~45,000-year-old Homo sapiens at Ilsenhöhle in Ranis, Germany." in Nature Ecology Evolution. 
+[Geoff Smith](https://doi.org/10.1038/s41559-023-02303-6) et al., (2024) published "The ecology, subsistence and diet of ~45,000-year-old Homo sapiens at Ilsenhöhle in Ranis, Germany." in Nature Ecology Evolution. /n
 [Youri Lammers](https://www.researchgate.net/profile/Youri-Lammers) et al., (2024) published "[Multiplexing PCR allows the identification of within-species genetic diversity in ancient eDNA](https://doi.org/10.1111/1755-0998.13926)" in Molecular Ecology Resources.
 [Gianluca Grasso](https://doi.org/10.1111/1751-7915.14390) et al., (2024) published "Paleomicrobiology: Tracking the past microbial life from single species to entire microbial communities" in Microbial Biotechnology.
 [Taryn Johnson](https://www.researchgate.net/profile/Taryn-Johnson-3) et al., (2024) published "[Working Ethically with Ancient DNA from Composites in the United States](https://doi.org/10.1017/aap.2023.32)" in Advances in Archaeological Practice.
