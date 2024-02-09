@@ -16,6 +16,8 @@ Guilia: giulia.zampirolo@sund.ku.dk
 Mikkel: mwpedersen@sund.ku.dk
 
 
+
+
 **Recently published papers:**
 
 [Geoff Smith] et al., (2024) published "[The ecology, subsistence and diet of ~45,000-year-old Homo sapiens at Ilsenhöhle in Ranis, Germany.](https://doi.org/10.1038/s41559-023-02303-6)" in Nature Ecology Evolution. 
