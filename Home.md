@@ -16,7 +16,7 @@ Guilia: giulia.zampirolo@sund.ku.dk
 Mikkel: mwpedersen@sund.ku.dk
 
 
-
+**Recently published papers:**
 [Geoff Smith] et al., (2024) published "[The ecology, subsistence and diet of ~45,000-year-old Homo sapiens at Ilsenhöhle in Ranis, Germany.](https://doi.org/10.1038/s41559-023-02303-6)" in Nature Ecology Evolution. 
 
 
@@ -38,6 +38,6 @@ Luca Nishimura et al., (2024) published "[Metagenomic analyses of 7000 to 5500 y
 Stella Z Buchwald et al., (2024) published "[Plankton community changes during the last 124 000 years in the subarctic Bering Sea derived from sedimentary ancient DNA](https://doi.org/10.1093/ismejo/wrad006)" in The ISME Journal.
 
 
-Preprints
+**Preprints**
 
 Xinlu Li (2023) made the preprint "[Biological Evolution Reflected from Sediment Ancient DNA by the High-throughput Sequencing](https://doi.org/10.22541/au.170664633.39793599/v1)" available at Authorea Preprints
