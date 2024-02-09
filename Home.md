@@ -17,13 +17,14 @@ Mikkel: mwpedersen@sund.ku.dk
 
 
 **Recently published papers:**
+
 [Geoff Smith] et al., (2024) published "[The ecology, subsistence and diet of ~45,000-year-old Homo sapiens at Ilsenhöhle in Ranis, Germany.](https://doi.org/10.1038/s41559-023-02303-6)" in Nature Ecology Evolution. 
 
 
 Youri Lammers et al., (2024) published "[Multiplexing PCR allows the identification of within-species genetic diversity in ancient eDNA](https://doi.org/10.1111/1755-0998.13926)" in Molecular Ecology Resources.
 
 
-Gianluca Grasso et al., (2024) published "Paleomicrobiology: Tracking the past microbial life from single species to entire microbial communities" in Microbial Biotechnology.
+Gianluca Grasso et al., (2024) published "[Paleomicrobiology: Tracking the past microbial life from single species to entire microbial communities](https://ami-journals.onlinelibrary.wiley.com/doi/full/10.1111/1751-7915.14390)" in Microbial Biotechnology.
 
 
 Taryn Johnson et al., (2024) published "[Working Ethically with Ancient DNA from Composites in the United States](https://doi.org/10.1017/aap.2023.32)" in Advances in Archaeological Practice.
