@@ -1,6 +1,5 @@
-**Next Journal Club meeting is the 21st of March, at 2pm in the Forhus 7 at the GeoGenetic meeting room.**
 
-We will read and discuss this recent [paper](https://elifesciences.org/reviewed-preprints/89992#) **Mitochondrial genomes of Pleistocene megafauna retrieved from recent sediment layers of two Siberian lakes** by Seeber et al. preprint (2nd version). **COOL** thing you can read the reviewer comments [here](https://elifesciences.org/reviewed-preprints/89992/reviews#tab-content#tab-content). 
+We read and discussed this recent [paper](https://elifesciences.org/reviewed-preprints/89992#) **Mitochondrial genomes of Pleistocene megafauna retrieved from recent sediment layers of two Siberian lakes** by Seeber et al. preprint (2nd version). **COOL** thing is you can read the reviewer comments [here](https://elifesciences.org/reviewed-preprints/89992/reviews#tab-content#tab-content). Supplementary information can be found [here](https://www.biorxiv.org/content/biorxiv/early/2023/06/16/2023.06.16.545324/DC1/embed/media-1.pdf?download=true) 
 
 ---
 
