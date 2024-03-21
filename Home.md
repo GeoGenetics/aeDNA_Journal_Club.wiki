@@ -23,29 +23,28 @@ Mikkel: mwpedersen@sund.ku.dk
 
 **Recently published papers:**
 
-New papers
-Jan Laine et al., (2024) published "[Late Pleistocene stickleback environmental genomes reveal the chronology of freshwater adaptation ](https://doi.org/10.1016/j.cub.2024.01.056)" in Current Biology.
 
-[Claudia Piccini](https://www.researchgate.net/profile/Claudia-Piccini) et al., (2024) published "[Prokaryotic richness and diversity increased during Holocene glacier retreat and onset of an Antarctic Lake ](https://doi.org/10.1038/s43247-024-01245-6)" in communications earth & environment.
+Armando Espinosa Prieto et al., (2024) published "[Finding the perfect pairs: A matchmaking of plant markers and primers for multi-marker eDNA metabarcoding ](https://doi.org/10.1111/1755-0998.13937)", Molecular Ecology Resources.
 
-[Nicole R. Foster](https://scholar.google.com/citations?user=ErnVokkAAAAJ&hl=en&oi=ao) et al., (2024) published "[Environmental DNA identifies coastalplant community shift 1,000 years agoin Torrens Island, South Australia ](https://sedadna.github.io/category/news/10.1038/s43247-024-01277-y)" in communications earth & environment.
+Leighton King et al., (2024) published "[Anthropogenic forcing leads to an abrupt shift to phytoplankton dominance in a shallow eutrophic lake ](https://doi.org/10.1111/fwb.14214)", Freshwater Biology.
 
-[Dongna Yan](https://www.researchgate.net/profile/Yan-Dongna) et al., (2024) published "[Organic matter content and source is associated with the depth-dependent distribution of prokaryotes in lake sediments](https://doi.org/10.1111/fwb.14223)" in Freshwater Biology.
+Claudia Piccini et al., (2024) published "[Prokaryotic richness and diversity increased during Holocene glacier retreat and onset of an Antarctic Lake ](https://doi.org/10.1038/s43247-024-01245-6)" in communications earth & environment.
 
-[Dongna Yan](https://www.researchgate.net/profile/Yan-Dongna) et al., (2024) published "[Anthropogenic drivers accelerate the changes of lake microbial eukaryotic communities over the past 160 years](https://doi.org/10.1016/j.quascirev.2024.108535)" in Quaternary Science Reviews.
+Nicole R. Foster et al., (2024) published "[Environmental DNA identifies coastalplant community shift 1,000 years agoin Torrens Island, South Australia ](https://sedadna.github.io/category/news/10.1038/s43247-024-01277-y)" in communications earth & environment.
 
-Prashasti Singh et al., (2024) published "[Marine sedimentary ancient DNA from Antarctic diatoms ](https://doi.org/10.1016/j.palaeo.2024.112090)" in Palaeogeography, Palaeoclimatology, Palaeoecology.
+Dongna Y. et al., (2024) published "[Organic matter content and source is associated with the depth-dependent distribution of prokaryotes in lake sediments](https://doi.org/10.1111/fwb.14223)", Freshwater Biology.
 
-[Georgia Thomson-Laing](https://www.researchgate.net/profile/Georgia-Thomson-Laing) et al., (2024) published "[Sedimentary ancient DNA reveals the impact of anthropogenic land use disturbance and ecological shifts on fish community structure in small lowland lake ](https://doi.org/10.1016/j.scitotenv.2024.171266)" in Science of The Total Environment.
+Prashasti Singh et al., (2024) published "[Marine sedimentary ancient DNA from Antarctic diatoms](https://doi.org/10.1016/j.palaeo.2024.112090)" in Palaeogeography, Palaeoclimatology, Palaeoecology.
 
-[Armando Espinosa Prieto](https://www.researchgate.net/profile/Armando-Espinosa-Prieto) et al., (2024) published "[Finding the perfect pairs: A matchmaking of plant markers and primers for multi-marker eDNA metabarcoding ](https://doi.org/10.1111/1755-0998.13937)" in Molecular Ecology Resources.
+Dongna Y. et al., (2024) published "[Anthropogenic drivers accelerate the changes of lake microbial eukaryotic communities over the past 160 years](https://doi.org/10.1016/j.quascirev.2024.108535)", QSR.
 
-[Leighton King](https://scholar.google.com/citations?user=5tPsLGcAAAAJ&hl=en&oi=sra) et al., (2024) published "[Anthropogenic forcing leads to an abrupt shift to phytoplankton dominance in a shallow eutrophic lake ](https://doi.org/10.1111/fwb.14214)" in Freshwater Biology.
+Georgia Thomson-Laing et al., (2024) published "[Sedimentary ancient DNA reveals the impact of anthropogenic land use disturbance and ecological shifts on fish community structure in small lowland lake ](https://doi.org/10.1016/j.scitotenv.2024.171266)", Science of The Total Environment.
 
+Jan Laine et al., (2024) published "[Late Pleistocene stickleback environmental genomes reveal the chronology of freshwater adaptation](https://doi.org/10.1016/j.cub.2024.01.056)", Current Biology.
 
 **Preprints**
 
-[Alexandra Schmidt](https://www.researchgate.net/profile/Alexandra-Schmidt-11)(2023) made the preprint "[Decoding the Baltic Sea's Past and Present: A simple Molecular Index for Ecosystem Assessment](https://doi.org/10.1101/2024.02.29.582456)" available at bioRxiv
+Alexandra Schmidt (2023) preprint "[Decoding the Baltic Sea's Past and Present: A simple Molecular Index for Ecosystem Assessment](https://doi.org/10.1101/2024.02.29.582456)", bioRxiv.
 
-[Aleksandra Laura Pach](https://www.researchgate.net/profile/Aleksandra-Laura-Pach)(2023) made the preprint "[Digesting the data: Proper validation in ancient metagenomic studies is essential](https://doi.org/10.1101/2024.02.27.581519)" available at bioRxiv
+Aleksandra Laura Pach (2023) preprint "[Digesting the data: Proper validation in ancient metagenomic studies is essential](https://doi.org/10.1101/2024.02.27.581519)", bioRxiv
 
