@@ -1,5 +1,5 @@
 
-We read and discussed this recent [paper](https://elifesciences.org/reviewed-preprints/89992#) **Mitochondrial genomes of Pleistocene megafauna retrieved from recent sediment layers of two Siberian lakes** by Seeber et al. preprint (2nd version). **COOL** thing is you can read the reviewer comments [here](https://elifesciences.org/reviewed-preprints/89992/reviews#tab-content#tab-content). Supplementary information can be found [here](https://www.biorxiv.org/content/biorxiv/early/2023/06/16/2023.06.16.545324/DC1/embed/media-1.pdf?download=true) 
+We read and discussed this recent [paper](https://elifesciences.org/reviewed-preprints/89992#) **Mitochondrial genomes of Pleistocene megafauna retrieved from recent sediment layers of two Siberian lakes** by Seeber et al. preprint (2nd version). **COOL** thing is you can read the reviewer comments [here](https://elifesciences.org/reviewed-preprints/89992/reviews#tab-content#tab-content). Supplementary information can be found [here](https://www.biorxiv.org/content/biorxiv/early/2023/06/16/2023.06.16.545324/DC1/embed/media-1.pdf?download=true). Please note that there is an older biorxiv version too [here](biorxiv.org/content/10.1101/2023.06.16.545324v1.full).
 
 ---
 
