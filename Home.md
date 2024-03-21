@@ -6,7 +6,7 @@ This journal club is an open offer to anyone who would like to read and discuss 
 
 The location is the meeting room in Forhus 7, Øster Voldgade 7, 1350 Kbh C. 
 
-We will read and discuss this recent [paper](https://elifesciences.org/reviewed-preprints/89992#) **Mitochondrial genomes of Pleistocene megafauna retrieved from recent sediment layers of two Siberian lakes** by Seeber et al. preprint (2nd version). **COOL** thing you can read the reviewer comments [here](https://elifesciences.org/reviewed-preprints/89992/reviews#tab-content#tab-content). 
+We will read and discuss this recent [paper](https://www.nature.com/articles/s41467-022-34010-4) **High resolution ancient sedimentary DNA shows that alpine plant diversity is associated with human land use and climate change** by Garcés-Pastor et al. (2022).
 
 
 If you are interested in reading more the Sedimentary Ancient DNA Society compiles a list of [literature](https://scholar.google.com/citations?hl=en&user=90ytJ14AAAAJ&view_op=list_works&sortby=pubdate) that includes sedimentary DNA both modern and ancient. 
