@@ -28,13 +28,13 @@ Armando Espinosa Prieto et al., (2024) published "[Finding the perfect pairs: A 
 
 Leighton King et al., (2024) published "[Anthropogenic forcing leads to an abrupt shift to phytoplankton dominance in a shallow eutrophic lake ](https://doi.org/10.1111/fwb.14214)", Freshwater Biology.
 
-Claudia Piccini et al., (2024) published "[Prokaryotic richness and diversity increased during Holocene glacier retreat and onset of an Antarctic Lake ](https://doi.org/10.1038/s43247-024-01245-6)" in communications earth & environment.
+Claudia Piccini et al., (2024) published "[Prokaryotic richness and diversity increased during Holocene glacier retreat and onset of an Antarctic Lake ](https://doi.org/10.1038/s43247-024-01245-6)", Communications earth & environment.
 
-Nicole R. Foster et al., (2024) published "[Environmental DNA identifies coastalplant community shift 1,000 years agoin Torrens Island, South Australia ](https://sedadna.github.io/category/news/10.1038/s43247-024-01277-y)" in communications earth & environment.
+Nicole R. Foster et al., (2024) published "[Environmental DNA identifies coastalplant community shift 1,000 years agoin Torrens Island, South Australia ](https://www.nature.com/articles/s43247-024-01277-y)", Communications earth & environment.
 
 Dongna Y. et al., (2024) published "[Organic matter content and source is associated with the depth-dependent distribution of prokaryotes in lake sediments](https://doi.org/10.1111/fwb.14223)", Freshwater Biology.
 
-Prashasti Singh et al., (2024) published "[Marine sedimentary ancient DNA from Antarctic diatoms](https://doi.org/10.1016/j.palaeo.2024.112090)" in Palaeogeography, Palaeoclimatology, Palaeoecology.
+Prashasti Singh et al., (2024) published "[Marine sedimentary ancient DNA from Antarctic diatoms](https://doi.org/10.1016/j.palaeo.2024.112090)", Palaeogeography, Palaeoclimatology, Palaeoecology.
 
 Dongna Y. et al., (2024) published "[Anthropogenic drivers accelerate the changes of lake microbial eukaryotic communities over the past 160 years](https://doi.org/10.1016/j.quascirev.2024.108535)", QSR.
 
@@ -46,5 +46,5 @@ Jan Laine et al., (2024) published "[Late Pleistocene stickleback environmental 
 
 Alexandra Schmidt (2023) preprint "[Decoding the Baltic Sea's Past and Present: A simple Molecular Index for Ecosystem Assessment](https://doi.org/10.1101/2024.02.29.582456)", bioRxiv.
 
-Aleksandra Laura Pach (2023) preprint "[Digesting the data: Proper validation in ancient metagenomic studies is essential](https://doi.org/10.1101/2024.02.27.581519)", bioRxiv
+Aleksandra Laura Pach (2023) preprint "[Digesting the data: Proper validation in ancient metagenomic studies is essential](https://doi.org/10.1101/2024.02.27.581519)", bioRxiv.
 
