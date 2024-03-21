@@ -1,6 +1,6 @@
 # Welcome to the Ancient eDNA Journal Club wiki!
 
-**Next Journal Club meeting is the 14th of March, at 2pm in the Forhus 7 at the GeoGenetic meeting room.**
+**Next Journal Club meeting will be 25th of April, at 2pm in the Forhus 7 at the GeoGenetic meeting room.**
 
 This journal club is an open offer to anyone who would like to read and discuss literature within the field of ancient environmental DNA/genomics. It will include papers with various scopes, but that all confines within the Ancient eDNA field. 
 
@@ -23,27 +23,29 @@ Mikkel: mwpedersen@sund.ku.dk
 
 **Recently published papers:**
 
-[Geoff Smith] et al., (2024) published "[The ecology, subsistence and diet of ~45,000-year-old Homo sapiens at Ilsenhöhle in Ranis, Germany.](https://doi.org/10.1038/s41559-023-02303-6)" in Nature Ecology Evolution. 
+New papers
+Jan Laine et al., (2024) published "[Late Pleistocene stickleback environmental genomes reveal the chronology of freshwater adaptation ](https://doi.org/10.1016/j.cub.2024.01.056)" in Current Biology.
 
+[Claudia Piccini](https://www.researchgate.net/profile/Claudia-Piccini) et al., (2024) published "[Prokaryotic richness and diversity increased during Holocene glacier retreat and onset of an Antarctic Lake ](https://doi.org/10.1038/s43247-024-01245-6)" in communications earth & environment.
 
-Youri Lammers et al., (2024) published "[Multiplexing PCR allows the identification of within-species genetic diversity in ancient eDNA](https://doi.org/10.1111/1755-0998.13926)" in Molecular Ecology Resources.
+[Nicole R. Foster](https://scholar.google.com/citations?user=ErnVokkAAAAJ&hl=en&oi=ao) et al., (2024) published "[Environmental DNA identifies coastalplant community shift 1,000 years agoin Torrens Island, South Australia ](https://sedadna.github.io/category/news/10.1038/s43247-024-01277-y)" in communications earth & environment.
 
+[Dongna Yan](https://www.researchgate.net/profile/Yan-Dongna) et al., (2024) published "[Organic matter content and source is associated with the depth-dependent distribution of prokaryotes in lake sediments](https://doi.org/10.1111/fwb.14223)" in Freshwater Biology.
 
-Gianluca Grasso et al., (2024) published "[Paleomicrobiology: Tracking the past microbial life from single species to entire microbial communities](https://ami-journals.onlinelibrary.wiley.com/doi/full/10.1111/1751-7915.14390)" in Microbial Biotechnology.
+[Dongna Yan](https://www.researchgate.net/profile/Yan-Dongna) et al., (2024) published "[Anthropogenic drivers accelerate the changes of lake microbial eukaryotic communities over the past 160 years](https://doi.org/10.1016/j.quascirev.2024.108535)" in Quaternary Science Reviews.
 
+Prashasti Singh et al., (2024) published "[Marine sedimentary ancient DNA from Antarctic diatoms ](https://doi.org/10.1016/j.palaeo.2024.112090)" in Palaeogeography, Palaeoclimatology, Palaeoecology.
 
-Taryn Johnson et al., (2024) published "[Working Ethically with Ancient DNA from Composites in the United States](https://doi.org/10.1017/aap.2023.32)" in Advances in Archaeological Practice.
+[Georgia Thomson-Laing](https://www.researchgate.net/profile/Georgia-Thomson-Laing) et al., (2024) published "[Sedimentary ancient DNA reveals the impact of anthropogenic land use disturbance and ecological shifts on fish community structure in small lowland lake ](https://doi.org/10.1016/j.scitotenv.2024.171266)" in Science of The Total Environment.
 
+[Armando Espinosa Prieto](https://www.researchgate.net/profile/Armando-Espinosa-Prieto) et al., (2024) published "[Finding the perfect pairs: A matchmaking of plant markers and primers for multi-marker eDNA metabarcoding ](https://doi.org/10.1111/1755-0998.13937)" in Molecular Ecology Resources.
 
-Sara Harðardóttir et al., (2024) published "[Millennial-scale variations in Arctic sea ice are recorded in sedimentary ancient DNA of the microalga Polarella glacialis](https://doi.org/10.1038/s43247-023-01179-5)" in Communications Earth & Environment.
-
-
-Luca Nishimura et al., (2024) published "[Metagenomic analyses of 7000 to 5500 years old coprolites excavated from the Torihama shell-mound site in the Japanese archipelago](https://doi.org/10.1371/journal.pone.0295924)" in PLoS ONE.
-
-
-Stella Z Buchwald et al., (2024) published "[Plankton community changes during the last 124 000 years in the subarctic Bering Sea derived from sedimentary ancient DNA](https://doi.org/10.1093/ismejo/wrad006)" in The ISME Journal.
+[Leighton King](https://scholar.google.com/citations?user=5tPsLGcAAAAJ&hl=en&oi=sra) et al., (2024) published "[Anthropogenic forcing leads to an abrupt shift to phytoplankton dominance in a shallow eutrophic lake ](https://doi.org/10.1111/fwb.14214)" in Freshwater Biology.
 
 
 **Preprints**
 
-Xinlu Li (2023) made the preprint "[Biological Evolution Reflected from Sediment Ancient DNA by the High-throughput Sequencing](https://doi.org/10.22541/au.170664633.39793599/v1)" available at Authorea Preprints
+[Alexandra Schmidt](https://www.researchgate.net/profile/Alexandra-Schmidt-11)(2023) made the preprint "[Decoding the Baltic Sea's Past and Present: A simple Molecular Index for Ecosystem Assessment](https://doi.org/10.1101/2024.02.29.582456)" available at bioRxiv
+
+[Aleksandra Laura Pach](https://www.researchgate.net/profile/Aleksandra-Laura-Pach)(2023) made the preprint "[Digesting the data: Proper validation in ancient metagenomic studies is essential](https://doi.org/10.1101/2024.02.27.581519)" available at bioRxiv
+
