@@ -1,4 +1,4 @@
-![Journal club gathering](pics/6.webp)
+![Journal club gathering](/GeoGenetics/aeDNA_Journal_Club/tree/main/pics/6.webp)
 
 
 ## Welcome to the Ancient eDNA Journal Club wiki!
