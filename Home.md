@@ -1,4 +1,4 @@
-![Journal club gathering](![Journal club gathering](https://github.com/GeoGenetics/aeDNA_Journal_Club/raw/main/pics/6.webp)
+[Journal club gathering](https://github.com/GeoGenetics/aeDNA_Journal_Club/raw/main/pics/6.webp)
 
 
 ## Welcome to the Ancient eDNA Journal Club wiki!
