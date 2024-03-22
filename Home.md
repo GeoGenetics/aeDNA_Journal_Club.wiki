@@ -23,7 +23,7 @@ Mikkel: mwpedersen@sund.ku.dk
 
 **Recently published papers:**
 
-McCauley et al., 2024, https://www.sciencedirect.com/science/article/pii/S0048969723081809
+McCauley et al., 2024, [Multicellular species environmental DNA (eDNA) research constrained by overfocus on mitochondrial DNA](https://www.sciencedirect.com/science/article/pii/S0048969723081809), Science of the Total Environment. 
 
 Armando Espinosa Prieto et al., 2024. published "[Finding the perfect pairs: A matchmaking of plant markers and primers for multi-marker eDNA metabarcoding ](https://doi.org/10.1111/1755-0998.13937)", Molecular Ecology Resources.
 
