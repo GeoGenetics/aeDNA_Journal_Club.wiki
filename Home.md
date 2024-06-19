@@ -2,7 +2,7 @@
 ![Journal club gathering](https://github.com/GeoGenetics/aeDNA_Journal_Club/raw/main/pics/6.webp)
 
 
-**Next Journal Club meeting will be 20th of June, at 2pm in the Forhus 7 at the GeoGenetic meeting room.**
+**Next Journal Club meeting will be 26th of June, at 1pm in the Forhus 7 at the GeoGenetic meeting room.**
 
 This journal club is an open offer to anyone who would like to read and discuss literature within the field of ancient environmental DNA/genomics. It will include papers with various scopes, but that all confines within the Ancient eDNA field. 
 
